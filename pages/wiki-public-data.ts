@@ -1,7 +1,54 @@
 // Generated public summary data. Do not edit manually.
 export const publicWikiData = {
-  "updatedAt": "2026-12-10T15:01:58+08:00",
+  "updatedAt": "2026-12-11T14:17:49+08:00",
   "items": [
+    {
+      "id": "3211d4e96a21",
+      "title": "公众号完整原文｜世界 193 个联合国成员国｜国土面积 + 国旗原创描述",
+      "platform": "wechat-article",
+      "content_type": "article",
+      "source_url": "https://mp.weixin.qq.com/s/nuoNktDDKzUi2jbI8TkzUQ",
+      "author": "要学习要劳动",
+      "published_at": "2026-11-20",
+      "captured_at": "2026-12-11T14:17:49+08:00",
+      "completeness": "full",
+      "topics": [
+        "世界地理",
+        "国旗",
+        "联合国"
+      ],
+      "people": [
+        "要学习要劳动"
+      ],
+      "concepts": [
+        "联合国会员国",
+        "非会员观察员国",
+        "国土面积",
+        "陆地面积",
+        "地表总面积",
+        "国旗图案",
+        "旗帜版本"
+      ],
+      "summary": "这篇公众号尝试用国名、面积（平方公里）和国旗样式做世界地理速查，便于把位置、规模和国旗图形联系起来。核对后发现，正文虽有 193 行，去重后只有 172 个不同条目，且有非会员观察员条目、缺少多个联合国会员国，面积顺序也有倒置，部分旗面描述有误或过时。适合当作识旗线索，不宜直接用作会员国名录、面积排名或国旗标准。",
+      "keyPoints": [
+        "原文的结构是先看一张世界地图，再逐项给国名、面积和旗面外观。旗帜说明主要围绕底色、条纹方向、十字、星月、太阳、国徽等可见特征；这种结构有助于识记，但不意味着每项数据都经过官方核对。（导语、配图与主列表）",
+        "去重结果：前段 172 行，后面标为‘剩余 21 国’的 21 行都能在前段找到，例如塞内加尔、乌拉圭、韩国。按国名和旗帜符号分别去重，均为 172 项，193 是行数而不是独立条目数。（主列表与末尾续表；整理者复核）",
+        "原文漏列法国、西班牙、乌克兰、南苏丹等联合国会员国，又把巴勒斯坦与梵蒂冈列在会员国表中。联合国的正式非会员观察员名单写作‘巴勒斯坦国’和‘教廷’；两者不能计入 193 个联合国会员国，且教廷这一 UN 名称不应直接用‘梵蒂冈’替代。（正文名录；联合国会员国及非会员观察员名单）",
+        "原文宣称按面积降序，但尼泊尔（147,181 平方公里）列在数值较小的塔吉克斯坦（143,100 平方公里）之后；巴林也排在数值较小的条目之后。这是在原文自己的数字上就能查出的排序问题，不代表这些数值已经核实。（主列表的塔吉克斯坦、尼泊尔及巴林条目）",
+        "面积不能只看单位。世界银行区分陆地面积与包含内陆水体及部分沿岸水域的地表总面积。文章来源没有逐条说明数据源、年份和是否计入水域，因此不要把表中数字当作口径统一的正式排名。（主列表及世界银行指标定义；整理者复核）",
+        "加拿大的原文描述将红白的位置弄反。加拿大政府的标准说明是红色旗面、中间白色方区、白区内一枚红色十一角枫叶。（加拿大条目及加拿大政府旗面说明）",
+        "澳大利亚和新西兰都有左上角的英国米字旗，适合放在一起辨认。澳方政府说明，澳大利亚的大联邦星在米字旗正下方，右侧是南十字座；原文把联邦星的位置写到了右侧。（澳大利亚、新西兰条目及澳大利亚政府旗面说明）",
+        "旗帜也有版本与生效时间。原文的叙利亚条目仍描述两星旧旗，而联合国 2025 年 4 月已宣布并记录升起新的三星旗。引用前应分开核查旗形、官方象征解释和资料日期。（叙利亚条目及联合国 2025 年 4 月记录）"
+      ],
+      "structure": "### 原文怎么用｜地图定位与旗帜识记\n\n先从地图找地理位置，再用国旗的分区方向、底色和核心图案建立记忆点。可以把北欧十字、横竖三色条纹、星月和纹章等相似元素放在一起对照；图案的视觉特征与作者赋予的象征含义要分开看。\n\n### 完整性复核｜有 193 行，不等于有 193 个会员国\n\n前表 172 行，续表 21 行均重复。以[联合国会员国名录](https://research.un.org/en/unmembers/currentmembers)核查是否属于该集合，另以[联合国非会员观察员名单](https://www.un.org/en/about-us/non-member-states)区分教廷与巴勒斯坦国的身份。唯一配图是世界地图，不能补足名录里的缺项。\n\n### 面积复核｜先对齐统计口径，再比较大小\n\n如需重做排序，应先统一统计年份和面积指标，区分世界银行的[陆地面积](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.TOTL.K2)和[地表总面积](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.SRF.TOTL.K2)，然后只对同一口径的数值排序。\n\n### 旗面复核｜将错误和旧版本从速记内容剥离\n\n参考[加拿大政府国旗说明](https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html)、[澳大利亚政府国旗说明](https://www.pmc.gov.au/resources/australian-symbols-booklet/national-symbols/australian-national-flag)及[联合国对叙利亚新旗的说明](https://www.un.org/sg/en/content/highlight/2025-04-24.html)。这些例子分别说明底色位置、图案布局和版本时间都可能出错；本文没有逐项鉴定其余旗帜。",
+      "updated_at": "",
+      "thoughts": "",
+      "related": [
+        "普通人环游世界，到底该怎么玩",
+        "什么地貌在中国看不到？自然风光爱好者出国可优先去这些国家和地区"
+      ],
+      "extractionNotes": ""
+    },
     {
       "id": "77f360b3a2c5",
       "title": "中国主要攀爬名山爬山时间对比",
@@ -5079,6 +5126,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "国旗",
+        "count": 1
+      },
+      {
         "name": "户外徒步",
         "count": 1
       },
@@ -5108,6 +5159,10 @@ export const publicWikiData = {
       },
       {
         "name": "丽江",
+        "count": 1
+      },
+      {
+        "name": "联合国",
         "count": 1
       },
       {
@@ -5160,6 +5215,10 @@ export const publicWikiData = {
       },
       {
         "name": "商业化",
+        "count": 1
+      },
+      {
+        "name": "世界地理",
         "count": 1
       },
       {
@@ -5554,6 +5613,10 @@ export const publicWikiData = {
       },
       {
         "name": "洋娃娃和小熊跳舞",
+        "count": 1
+      },
+      {
+        "name": "要学习要劳动",
         "count": 1
       },
       {
@@ -6419,6 +6482,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "地表总面积",
+        "count": 1
+      },
+      {
         "name": "地貌旅行清单",
         "count": 1
       },
@@ -6484,6 +6551,10 @@ export const publicWikiData = {
       },
       {
         "name": "防盗防骗",
+        "count": 1
+      },
+      {
+        "name": "非会员观察员国",
         "count": 1
       },
       {
@@ -6604,6 +6675,14 @@ export const publicWikiData = {
       },
       {
         "name": "国名系列",
+        "count": 1
+      },
+      {
+        "name": "国旗图案",
+        "count": 1
+      },
+      {
+        "name": "国土面积",
         "count": 1
       },
       {
@@ -6915,6 +6994,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "联合国会员国",
+        "count": 1
+      },
+      {
         "name": "磷脂酰丝氨酸",
         "count": 1
       },
@@ -6940,6 +7023,10 @@ export const publicWikiData = {
       },
       {
         "name": "楼层命名",
+        "count": 1
+      },
+      {
+        "name": "陆地面积",
         "count": 1
       },
       {
@@ -7104,6 +7191,10 @@ export const publicWikiData = {
       },
       {
         "name": "评论区观点",
+        "count": 1
+      },
+      {
+        "name": "旗帜版本",
         "count": 1
       },
       {
@@ -8470,7 +8561,7 @@ export const publicWikiData = {
     "platforms": [
       {
         "name": "wechat-article",
-        "count": 61
+        "count": 62
       },
       {
         "name": "web",
