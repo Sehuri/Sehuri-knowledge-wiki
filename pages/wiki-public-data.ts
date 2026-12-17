@@ -1,7 +1,56 @@
 // Generated public summary data. Do not edit manually.
 export const publicWikiData = {
-  "updatedAt": "2026-12-11T14:17:49+08:00",
+  "updatedAt": "2026-12-17T15:57:10+08:00",
   "items": [
+    {
+      "id": "ee89b70f60cd",
+      "title": "高中地理课讲的四大渔场，3个已经名存实亡？",
+      "platform": "wechat-article",
+      "content_type": "article",
+      "source_url": "https://mp.weixin.qq.com/s/YlkkKuVfDkD3ecI71duqoQ",
+      "author": "趣味地理",
+      "published_at": "2026-12-16",
+      "captured_at": "2026-12-17T15:57:10+08:00",
+      "completeness": "full",
+      "topics": [
+        "自然地理",
+        "世界地理",
+        "海洋生态",
+        "渔业"
+      ],
+      "people": [
+        "趣味地理"
+      ],
+      "concepts": [
+        "四大渔场",
+        "上升流",
+        "寒暖流交汇",
+        "黑潮",
+        "亲潮",
+        "北方鳕鱼",
+        "厄尔尼诺",
+        "捕捞配额",
+        "水产养殖"
+      ],
+      "summary": "文章以纽芬兰、北海、北海道和秘鲁四个传统地理案例为线索，解释洋流与上升流如何影响渔场，并讨论工业化捕捞、渔业管理和气候波动如何改变鱼群与渔获。它也指出养殖在全球水产品供给中的地位日益重要。标题的‘三个名存实亡’是作者概括，不能替代按海域、鱼种和种群核对的资源评估。",
+      "keyPoints": [
+        "四大渔场是用来理解海洋生产力的传统地理案例，不是当代全球产量排行榜。原文把前三处与不同水团的相遇联系起来，把秘鲁与沿岸上升流联系起来；示意图是理解环境的入口，不是渔业统计边界。（导语、图 1）",
+        "纽芬兰的北方鳕鱼是过度开发与长期重建的案例。加拿大 1992 年实施商业禁捕，2024 年对 2J3KL 北方鳕鱼以限额重建商业渔业。恢复有限捕捞不等于资源恢复到历史高位，也不能由此断言整个纽芬兰海域已无渔业。（纽芬兰段、图 2；加拿大渔业与海洋部资料）",
+        "北海的鳕鱼、鲱鱼等不能合并成同一个盛衰结论。原文强调工业拖网压力和配额管理；ICES 对不同种群分别给出捕捞建议，北海附近的鳕鱼还细分子种群。某个子种群承压，不等于所有鱼种都已枯竭。（北海段、图 3；ICES 捕捞建议）",
+        "北海道附近用黑潮和亲潮作为地理记忆点。日本水产研究机构分别评估太平洋、日本海北部、鄂霍次海南部等海域的相关鱼类种群，因此不宜用单一结论概括整个区域。原文没有给出能把鱼群变化归因于福岛排放的监测或研究，仅凭示意图上的洋流走向无法建立因果关系。（北海道段、图 4；整理者核对）",
+        "秘鲁沿岸的上升流把较冷、富营养的深层海水带到表层，经由浮游生物支撑鳀鱼等资源。厄尔尼诺可削弱这种上升流，影响鱼群分布与渔获；某一年产量反弹或下降，都不宜单独当成长期资源趋势。（秘鲁段、图 5；NOAA 和 FAO 资料）",
+        "对比野生捕捞与养殖，要用相同产品口径。FAO《世界渔业和水产养殖状况 2026》估计，2024 年全球捕捞水生动物约 9200 万吨，养殖水生动物约 1.03 亿吨；若把藻类也算进去，养殖总量才约 1.41 亿吨。原文的约 1.42 亿吨不能直接与仅统计水生动物的捕捞量对比。（结尾、图 6；FAO 统计核对）",
+        "整理者提炼：比较一个渔场的历史与现状，至少要对齐海域、物种或种群、年份和指标。渔获量会受配额、渔船活动和环境变化影响；它不是种群生物量的同义词。（延伸说明）"
+      ],
+      "structure": "### 为什么有这些渔场｜洋流与食物网\n\n先把海洋为什么适合鱼类聚集，与后来能捕到多少鱼分开。渔场示意图说明水团和上升流的空间关系，不能据此推出某个种群的现状。\n\n### 北方三处｜资源衰退不等于渔场消失\n\n对照[加拿大北方鳕鱼管理说明](https://www.dfo-mpo.gc.ca/about-notre-sujet/engagement/2025/recreational-groundfish-fishery-peche-recreative-poisson-fond-eng.html)、[ICES 北海附近鳕鱼建议](https://asd.ices.dk/viewAdvice/7245)、[ICES 北海鲱鱼建议](https://asd.ices.dk/viewAdvice/5099)与[日本北海道区块资源评估](https://www.fra.go.jp/shigen/fisheries_resources/meeting/stock_assessment_meeting/2026/sa2026-sc01.html)。这些资料的海域和种群定义不同，不应用一个词概括三地状态。\n\n### 秘鲁｜同一海域也会随年份大幅变化\n\n[NOAA 对厄尔尼诺与渔业的说明](https://www.noaa.gov/education/resource-collections/weather-atmosphere/el-nino)解释了上升流变化如何影响沿岸食物网。作者对经济发展阶段与开发强度的联想未给出证据，不作为秘鲁渔场现状的解释。\n\n### 全球供给｜看清含不含藻类\n\n[FAO 2026 年度报告发布说明](https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/)提供同口径的捕捞与养殖水生动物数据。养殖产量超过捕捞，与某个天然鱼群是否健康是两个问题。",
+      "updated_at": "",
+      "thoughts": "",
+      "related": [
+        "什么地貌在中国看不到？自然风光爱好者出国可优先去这些国家和地区",
+        "公众号完整原文｜世界 193 个联合国成员国｜国土面积 + 国旗原创描述"
+      ],
+      "extractionNotes": ""
+    },
     {
       "id": "3211d4e96a21",
       "title": "公众号完整原文｜世界 193 个联合国成员国｜国土面积 + 国旗原创描述",
@@ -4942,6 +4991,10 @@ export const publicWikiData = {
         "count": 4
       },
       {
+        "name": "自然地理",
+        "count": 4
+      },
+      {
         "name": "办公智能体",
         "count": 3
       },
@@ -4990,10 +5043,6 @@ export const publicWikiData = {
         "count": 3
       },
       {
-        "name": "自然地理",
-        "count": 3
-      },
-      {
         "name": "AI安全",
         "count": 3
       },
@@ -5035,6 +5084,10 @@ export const publicWikiData = {
       },
       {
         "name": "生产力工具",
+        "count": 2
+      },
+      {
+        "name": "世界地理",
         "count": 2
       },
       {
@@ -5130,6 +5183,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "海洋生态",
+        "count": 1
+      },
+      {
         "name": "户外徒步",
         "count": 1
       },
@@ -5218,10 +5275,6 @@ export const publicWikiData = {
         "count": 1
       },
       {
-        "name": "世界地理",
-        "count": 1
-      },
-      {
         "name": "书单",
         "count": 1
       },
@@ -5243,6 +5296,10 @@ export const publicWikiData = {
       },
       {
         "name": "用脑健康",
+        "count": 1
+      },
+      {
+        "name": "渔业",
         "count": 1
       },
       {
@@ -5533,6 +5590,10 @@ export const publicWikiData = {
       },
       {
         "name": "契诃夫",
+        "count": 1
+      },
+      {
+        "name": "趣味地理",
         "count": 1
       },
       {
@@ -6286,6 +6347,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "北方鳕鱼",
+        "count": 1
+      },
+      {
         "name": "北欧犯罪小说",
         "count": 1
       },
@@ -6307,6 +6372,10 @@ export const publicWikiData = {
       },
       {
         "name": "并行判断",
+        "count": 1
+      },
+      {
+        "name": "捕捞配额",
         "count": 1
       },
       {
@@ -6534,6 +6603,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "厄尔尼诺",
+        "count": 1
+      },
+      {
         "name": "恩格斯停顿",
         "count": 1
       },
@@ -6710,6 +6783,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "寒暖流交汇",
+        "count": 1
+      },
+      {
         "name": "航班超售",
         "count": 1
       },
@@ -6727,6 +6804,10 @@ export const publicWikiData = {
       },
       {
         "name": "合并冲突",
+        "count": 1
+      },
+      {
+        "name": "黑潮",
         "count": 1
       },
       {
@@ -7218,6 +7299,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "亲潮",
+        "count": 1
+      },
+      {
         "name": "亲子旅行",
         "count": 1
       },
@@ -7299,6 +7384,10 @@ export const publicWikiData = {
       },
       {
         "name": "商业动线",
+        "count": 1
+      },
+      {
+        "name": "上升流",
         "count": 1
       },
       {
@@ -7402,6 +7491,10 @@ export const publicWikiData = {
         "count": 1
       },
       {
+        "name": "水产养殖",
+        "count": 1
+      },
+      {
         "name": "私有化部署",
         "count": 1
       },
@@ -7411,6 +7504,10 @@ export const publicWikiData = {
       },
       {
         "name": "斯嘉丽",
+        "count": 1
+      },
+      {
+        "name": "四大渔场",
         "count": 1
       },
       {
@@ -8561,7 +8658,7 @@ export const publicWikiData = {
     "platforms": [
       {
         "name": "wechat-article",
-        "count": 62
+        "count": 63
       },
       {
         "name": "web",
